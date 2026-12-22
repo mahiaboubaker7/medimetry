@@ -32,6 +32,24 @@ You can also install the in-development version with::
     pip install https://github.com/nerdocs/medimetry/archive/refs/heads/main.zip
 
 
+## Quick start
+
+After installing medimetry, you can import the functions you need directly into your Python project.
+
+For example:
+
+```python
+from medimetry import renal
+
+# Explore the available renal calculation functions
+print(dir(renal))
+```
+
+Refer to the API documentation and cited references before using any calculation.
+
+**Important:** All results are provided for software development and research purposes. They are not a substitute for clinical judgment or independently validated clinical tools.
+
+
 ## Growth charts and WHO reference tables
 
 `medimetry.growth` computes pediatric z-scores/percentiles from LMS tables. The CDC 2000 tables (public domain) are
